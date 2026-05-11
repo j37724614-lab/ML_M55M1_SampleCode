@@ -10,13 +10,13 @@
       <TargetName>ObjectTracker</TargetName>
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
-      <pCCUsed>6230000::V6.23::ARMCLANG</pCCUsed>
+      <pCCUsed>6240000::V6.24::ARMCLANG</pCCUsed>
       <uAC6>1</uAC6>
       <TargetOption>
         <TargetCommonOption>
           <Device>M55M1H2LJAE</Device>
           <Vendor>Nuvoton</Vendor>
-          <PackID>Nuvoton.NuMicroM55_DFP.1.0.1</PackID>
+          <PackID>Nuvoton.NuMicroM55_DFP.3.1.4-rc.3</PackID>
           <PackURL>https://github.com/OpenNuvoton/cmsis-packs/raw/master/Nuvoton_DFP/</PackURL>
           <Cpu>IRAM(0x20100000,0x150000) IRAM2(0x30100000,0x150000) IROM(0x00100000,0x200000) IROM2(0x10100000,0x200000) CPUTYPE("Cortex-M55") FPU3(DFPU) DSP TZ MVE(FP) CLOCK(12000000) ESEL ELITTLE</Cpu>
           <FlashUtilSpec></FlashUtilSpec>
@@ -474,6 +474,16 @@
               <FileType>1</FileType>
               <FilePath>..\..\..\..\Library\StdDriver\src\pdma.c</FilePath>
             </File>
+            <File>
+              <FileName>i2c.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\Library\StdDriver\src\i2c.c</FilePath>
+            </File>
+            <File>
+              <FileName>i2s.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\..\..\..\Library\StdDriver\src\i2s.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -503,6 +513,11 @@
               <FileName>YOLOv8nODPostProcessing.cpp</FileName>
               <FileType>8</FileType>
               <FilePath>..\YOLOv8nODPostProcessing.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>VoicePlayer.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>..\VoicePlayer.cpp</FilePath>
             </File>
           </Files>
         </Group>
